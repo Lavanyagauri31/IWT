@@ -1,0 +1,45 @@
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background-color: #e0f7fa;
+    margin: 30px;
+}
+
+h1 {
+    color: white;
+    background-color: #00838f;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+h2 {
+    color: #006064;
+}
+
+form {
+    background-color: white;
+    max-width: 500px;
+    padding: 30px;
+    margin: 20px auto;
+    border-radius: 12px;
+}
+
+input, select, textarea {
+    padding: 10px;
+    margin: 8px;
+    border: 1px solid #aaa;
+    border-radius: 5px;
+}
+
+input[type="radio"] {
+    accent-color: #00838f;
+}
+
+input[type="submit"] {
+    background-color: #00838f;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    cursor: pointer;
+}
+</style>
