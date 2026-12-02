@@ -1,0 +1,45 @@
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eaf2f8;
+    margin: 30px;
+}
+
+h1 {
+    color: #154360;
+}
+
+h2 {
+    color: #2874a6;
+}
+
+table {
+    width: 90%;
+    margin: 30px auto;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+th {
+    background-color: #2874a6;
+    color: white;
+    padding: 15px;
+}
+
+td {
+    padding: 15px;
+    text-align: center;
+}
+
+td, th {
+    border: 1px solid #aaa;
+}
+
+tr:nth-child(even) {
+    background-color: #d6eaf8;
+}
+
+tr:hover {
+    background-color: #aed6f1;
+}
+</style>
