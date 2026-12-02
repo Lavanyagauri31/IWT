@@ -1,0 +1,50 @@
+<style>
+body {
+    font-family: Georgia, serif;
+    background-color: #fce4ec;
+    text-align: center;
+    margin: 25px;
+}
+
+h1 {
+    color: #ad1457;
+    background-color: #f8bbd0;
+    padding: 30px;
+    border-radius: 15px;
+    font-size: 35px;
+}
+
+h2 {
+    color: #c2185b;
+}
+
+h3 {
+    color: #880e4f;
+}
+
+p {
+    color: #6a1b4d;
+    font-size: 18px;
+}
+
+form {
+    background-color: white;
+    padding: 25px;
+    max-width: 400px;
+    margin: 20px auto;
+    border-radius: 15px;
+}
+
+input {
+    padding: 10px;
+    margin: 8px;
+    border-radius: 5px;
+}
+
+input[type="submit"] {
+    background-color: #c2185b;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+</style>
