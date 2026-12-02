@@ -1,0 +1,35 @@
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fdf2e9;
+    margin: 30px;
+}
+
+h1 {
+    color: #784212;
+    background-color: #f5cba7;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+h2 {
+    color: #a04000;
+    border-bottom: 2px solid #d35400;
+}
+
+p {
+    color: #4e342e;
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+ul, ol {
+    background-color: white;
+    padding: 25px 45px;
+    border-radius: 10px;
+}
+
+li {
+    padding: 7px;
+}
+</style>
