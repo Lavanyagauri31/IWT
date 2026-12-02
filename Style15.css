@@ -1,0 +1,59 @@
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background-color: #e8f5e9;
+    margin: 30px;
+}
+
+h1 {
+    color: white;
+    background-color: #1b5e20;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+h2 {
+    color: #2e7d32;
+    border-bottom: 2px solid #4caf50;
+    padding: 10px;
+}
+
+h3 {
+    color: #1b5e20;
+}
+
+p {
+    color: #37474f;
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+ul, ol {
+    background-color: white;
+    padding: 25px 45px;
+    border-radius: 10px;
+}
+
+li {
+    padding: 8px;
+    font-size: 17px;
+}
+
+img {
+    width: 300px;
+    border-radius: 12px;
+    border: 3px solid #388e3c;
+}
+
+input[type="checkbox"] {
+    accent-color: #2e7d32;
+}
+
+input[type="submit"] {
+    background-color: #2e7d32;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+}
+</style>
