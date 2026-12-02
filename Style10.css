@@ -1,0 +1,38 @@
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eafaf1;
+    margin: 30px;
+}
+
+h1 {
+    color: white;
+    background-color: #145a32;
+    padding: 25px;
+}
+
+h2 {
+    color: #239b56;
+}
+
+ul, ol {
+    background-color: white;
+    padding: 25px 45px;
+    border-radius: 10px;
+}
+
+li {
+    padding: 10px;
+    font-size: 18px;
+}
+
+p {
+    color: #34495e;
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+hr {
+    border: 1px solid #239b56;
+}
+</style>
