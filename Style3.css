@@ -1,0 +1,41 @@
+<style>
+body {
+    font-family: Georgia, serif;
+    background-color: #fff4e6;
+    margin: 30px;
+}
+
+h1 {
+    color: #a93226;
+    font-size: 40px;
+}
+
+h2 {
+    color: #d35400;
+    border-bottom: 2px solid #d35400;
+    padding-bottom: 8px;
+}
+
+h3 {
+    color: #784212;
+}
+
+ul {
+    background-color: white;
+    padding: 20px 40px;
+    border-radius: 10px;
+}
+
+li {
+    padding: 8px;
+    font-size: 18px;
+}
+
+p {
+    color: #5d4037;
+}
+
+hr {
+    border: 1px solid #d35400;
+}
+</style>
